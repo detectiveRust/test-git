@@ -1,1 +1,1 @@
-print("Gleb lox sabaka")
+print("Gleb lox sabaka ibanaya")
