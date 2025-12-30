@@ -1,1 +1,1 @@
-print("Gleb lox ccc2 ")
+print("Gleb lox sabaka")
